@@ -1,17 +1,13 @@
-// Jawaban satu baris untuk pertanyaan apakah semua air sama.
-// Keluaran ditulis apa adanya, tanpa baris baru di ujung berkas.
+// Entry satu baris: kontras dua air yang sama-sama masuk ke tubuh.
+// Jawaban singkatnya: tidak sama, karena fungsi dan urgensinya berbeda.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const baris =
-  "Tidak — air infus di RS nilainya nyawa, air di gelas cuma pelepas haus; sama-sama bening, beda jauh urgensinya.";
+const line =
+  "Tidak. Air infus di rumah sakit jaga nyawa, air di gelas cuma usir haus — beningnya sama, urgensinya beda jauh.";
 
-const jumlahKarakter = [...baris].length;
-if (jumlahKarakter < 1 || jumlahKarakter > 140) {
-  throw new Error("panjang jawaban harus 1 sampai 140 karakter");
-}
-if (baris !== baris.trim() || baris.includes("\n") || baris.includes("\r")) {
-  throw new Error("jawaban harus satu baris bersih tanpa spasi tepi");
+if (line.trim().length === 0 || line.length > 140 || /[\r\n]/.test(line)) {
+  throw new Error("baris entry harus satu baris berisi 1-140 karakter");
 }
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", baris, "utf8");
+writeFileSync("/output/entry.txt", line, "utf8");
