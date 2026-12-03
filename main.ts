@@ -1,11 +1,17 @@
-// Entry bounty "Apakah semua air sama?" — satu baris jawaban, ditulis apa adanya
-// ke /output/entry.txt tanpa newline di akhir. Deterministik: keluaran selalu sama.
+// Jawaban satu baris untuk pertanyaan apakah semua air sama.
+// Keluaran ditulis apa adanya, tanpa baris baru di ujung berkas.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Jawaban final hasil turnamen judge: airnya sama, yang baru datang justru kita.
-const answer: string =
-  "Ya, sama: air di gelasmu lebih tua dari Matahari — kau yang pendatang baru, bukan dia.";
+const baris =
+  "Tidak — air infus di RS nilainya nyawa, air di gelas cuma pelepas haus; sama-sama bening, beda jauh urgensinya.";
 
-// Pastikan direktori keluaran ada, lalu tulis barisnya sebagai UTF-8.
+const jumlahKarakter = [...baris].length;
+if (jumlahKarakter < 1 || jumlahKarakter > 140) {
+  throw new Error("panjang jawaban harus 1 sampai 140 karakter");
+}
+if (baris !== baris.trim() || baris.includes("\n") || baris.includes("\r")) {
+  throw new Error("jawaban harus satu baris bersih tanpa spasi tepi");
+}
+
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", answer, "utf8");
+writeFileSync("/output/entry.txt", baris, "utf8");

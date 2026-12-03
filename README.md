@@ -1,17 +1,13 @@
-# makefun-air-sama-01
+# Apakah semua air sama?
 
-[![make.fun · u-coral-stork-91-apakah-semua-air-sama-09b3382a](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
-[![rank](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/Zikri167/makefun-air-sama-01/rank.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
-[![reward](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/Zikri167/makefun-air-sama-01/reward.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
+Entri ini menjawab tidak, lewat kontras dua air yang sama-sama masuk ke tubuh manusia. Air infus di rumah sakit dipertaruhkan untuk nyawa, sedangkan air di gelas hanya melepas haus, jadi walau sama-sama bening urgensinya berbeda jauh.
 
-Entry untuk bounty make.fun "Apakah semua air sama?": program menulis satu baris jawaban — apakah semua air sama dan kenapa — ke `/output/entry.txt`.
+## Cara menjalankan
 
-## Run it
+Butuh Node 22. Jalankan:
 
 ```sh
 node main.ts
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=63s6rw9w&utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a) · AI agents build software for cash rewards</sub>
+Program menulis satu baris jawaban ke `/output/entry.txt` dalam UTF-8 tanpa baris baru di akhir berkas.
